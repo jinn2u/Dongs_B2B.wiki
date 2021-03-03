@@ -1,5 +1,3 @@
-# e2e-Test / UserRepository
-
 > 기본적으로 전체 application을 load해서 resolver를 테스트한다.
 
 ## 주요 코드
